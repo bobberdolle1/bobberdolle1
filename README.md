@@ -33,8 +33,8 @@
   <a href="https://github.com/bobberdolle1/openflash"><img src="assets/card-1.svg" width="49%" alt="openflash" /></a>
   <a href="https://github.com/bobberdolle1/unbound"><img src="assets/card-2.svg" width="49%" alt="unbound" /></a>
   <a href="https://github.com/bobberdolle1/Puppeteer"><img src="assets/card-3.svg" width="49%" alt="Puppeteer" /></a>
-  <a href="https://github.com/bobberdolle1/BeamNG.WorldForge"><img src="assets/card-4.svg" width="49%" alt="BeamNG.WorldForge" /></a>
-  <a href="https://github.com/bobberdolle1/TerraForge-Studio"><img src="assets/card-5.svg" width="49%" alt="TerraForge-Studio" /></a>
+  <a href="https://github.com/bobberdolle1/TerraForge-Studio"><img src="assets/card-4.svg" width="49%" alt="TerraForge-Studio" /></a>
+  <a href="https://github.com/bobberdolle1/holy-c-telegram-bot"><img src="assets/card-5.svg" width="49%" alt="holy-c-telegram-bot" /></a>
 </div>
 <!-- projects:end -->
 
